@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="HTML Training Program — a four-lesson course on semantic HTML, rich media, citations, and interactive elements with a responsive layout." />
+		<title>HTML Training Program</title>
+		<link rel="stylesheet" href="./style2.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>HTML Training Program</h1>
+			<nav class="nav-bar" aria-label="Primary navigation">
+				<a href="#hero">Home</a>
+				<a href="#course-cards">Courses</a>
+				<a href="#lesson-layout">Lessons</a>
+				<a href="#course-summary">Summary</a>
+				<a href="#site-footer">Contact Us</a>
+			</nav>
+		</header>
+
+		<main>
+			<!------------------------Hero Section ------------------------------->
+			<section id="hero">
+				<div class="hero-text">
+					<h2>HTML Training Program</h2>
+					<p>
+						Learn semantic HTML, media elements, and clean page structure by
+						building and refactoring real layouts step by step.
+					</p>
+					<a href="#lesson-layout" class="btn-link">Explore Lessons</a>
+				</div>
+
+				<div class="hero-image">
+					<img src="./images/html-media2.jpeg" alt="Laptop with a coffee mug" />
+				</div>
+			</section>
+
+			<!-----------------------Course Cards Section------------------------------>
+
+			<section id="course-cards">
+				<h2>Courses</h2>
+				<div class="course-controls">
+					<label for="course-search">Search courses</label>
+					<input type="search" id="course-search" />
+
+					<label for="course-category">Category</label>
+					<select id="course-category">
+						<option value="">All</option>
+						<option value="HTML">HTML</option>
+						<option value="CSS">CSS</option>
+					</select>
+
+					<label for="course-sort">Sort by title</label>
+					<select id="course-sort">
+						<option value="asc">A to Z</option>
+						<option value="desc">Z to A</option>
+					</select>
+				</div>
+				
+				<p id="course-status" class="status" role="status"></p>
+				<div class="card-grid">
+				</div>
+			</section>
+
+			<!------------------------------Lesson Layout section---------------------------------->
+			<div id="lesson-layout">
+				<section class="lesson-main">
+					<h2 id="lessons-heading">Course Lessons</h2>
+					<p id="lesson-status" class="status" role="status"></p>
+					<div id="lessons">
+					</div>
+				</section>
+
+				<aside class="lesson-sidebar" aria-label="Lesson outline and notes">
+					<h3>Lesson Outline</h3>
+					<ul>
+						<li><a href="#lesson-1">Lesson 1: Semantic Layout</a></li>
+						<li><a href="#lesson-2">Lesson 2: Rich Media &amp; Figures</a></li>
+						<li><a href="#lesson-3">Lesson 3: Quotes &amp; Text Details</a></li>
+						<li><a href="#lesson-4">Lesson 4: Interactive &amp; Dates</a></li>
+					</ul>
+
+					<h3>Study Checklist</h3>
+					<p>
+						Review each lesson's main paragraph and aside note, then check your
+						layout at mobile, tablet, and desktop widths.
+					</p>
+				</aside>
+			</div>
+
+			<!------------------------------Course Summary section---------------------------------->
+			<section id="course-summary">
+				<h2 id="summary-heading">Course Summary and Schedule</h2>
+
+				<div class="table-wrap">
+					<table class="summary-table">
+						<thead>
+							<tr>
+								<th scope="col">Module</th>
+								<th scope="col">Core Topics</th>
+								<th scope="col">Practice Focus</th>
+								<th scope="col">Duration</th>
+								<th scope="col">Status</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th scope="row">Lesson 1</th>
+								<td>Semantic Layout &amp; Structure</td>
+								<td>Header, main, article, aside, footer</td>
+								<td>2 Hours</td>
+								<td>Included</td>
+							</tr>
+							<tr>
+								<th scope="row">Lesson 2</th>
+								<td>Rich Media &amp; Figures</td>
+								<td>Images, audio, video, tracks, captions</td>
+								<td>2 Hours</td>
+								<td>Included</td>
+							</tr>
+							<tr>
+								<th scope="row">Lesson 3</th>
+								<td>Quotations &amp; Text Details</td>
+								<td>Blockquote, cite, code, kbd, abbr</td>
+								<td>1.5 Hours</td>
+								<td>Included</td>
+							</tr>
+							<tr>
+								<th scope="row">Lesson 4</th>
+								<td>Interactive &amp; Metadata Tags</td>
+								<td>Details, summary, dialog, time, address</td>
+								<td>1.5 Hours</td>
+								<td>Included</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+		</main>
+
+		<!-------------------------------------Footer Section----------------------------->
+			<footer id="site-footer" class="site-footer">
+				<div class="footer-grid">
+					<div class="footer-col footer-col-about">
+						<h3>HTML Training Program</h3>
+						<p>
+							Empowering developers to build semantic, accessible, and modern web
+							pages from scratch.
+						</p>
+					</div>
+
+					<nav class="footer-col footer-col-links" aria-label="Footer navigation">
+						<h3>Quick Links</h3>
+						<ul>
+							<li><a href="#hero">Home</a></li>
+							<li><a href="#course-cards">Courses</a></li>
+							<li><a href="#lesson-layout">Lessons</a></li>
+							<li><a href="#course-summary">Summary</a></li>
+						</ul>
+					</nav>
+
+						<div class="footer-col footer-col-contact">
+							<h3>Contact &amp; Location</h3>
+							<address>
+								Instructor: Moazzam Ali<br />
+								Contact No: <a href="tel:03073883370">0307-3883370</a><br />
+								Location: Centurus Plaza, F-10, Islamabad
+							</address>
+						</div>
+				</div>
+
+			<div class="footer-bottom">
+				<p>© 2026 HTML Training Program. All Rights Reserved.</p>
+			</div>
+		</footer>
+
+		<script type="module" src="./scripts/app.js"></script>
+	</body>
+</html>

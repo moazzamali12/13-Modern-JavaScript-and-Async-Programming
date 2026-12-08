@@ -1,0 +1,34 @@
+[
+   {
+    "id": 1, 
+    "imgSrc": "./images/html-media1.jpeg", 
+    "imgAlt": "HTML5 emblem", 
+    "title": "Semantic HTML", 
+    "description": "Write clean page structure, headings, lists, and accessible landmarks.",
+    "category": "HTML"
+  },
+  {
+    "id": 2, 
+    "imgSrc": "./images/html-media2.jpeg", 
+    "imgAlt": "Laptop with a coffee mug", 
+    "title": "Flexbox Layouts", 
+    "description": "Build navbars, hero sections, and flexible rows along one axis.",
+    "category": "CSS"
+  },
+  {
+    "id": 3, 
+    "imgSrc": "./images/html-media3.jpeg", 
+    "imgAlt": "HTML style guide poster", 
+    "title": "CSS Grid Systems", 
+    "description": "Create responsive multi-column grids and page layouts with gap.",
+    "category": "CSS"
+  },
+  {
+    "id": 4, 
+    "imgSrc": "./images/html-media4.jpeg", 
+    "imgAlt": "Two command windows showing code", 
+    "title": "Responsive & Interactive CSS", 
+    "description": "Scale with clamp(), style media cleanly, and add hover and focus states.",
+    "category": "CSS"
+  }
+]

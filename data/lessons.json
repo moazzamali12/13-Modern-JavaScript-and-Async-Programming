@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1, 
+    "title": "Lesson 1: Semantic Layout and Page Structure", 
+    "description": "Semantic layout tags provide clear structural meaning to a web page rather than just styling it. The main structural framework relies on elements like headers, navigation bars, main content areas, and footers. An article tag is specifically meant to hold self-contained, independent content, which makes it perfect for individual course lessons. Supplementary notes, tips, or secondary information that relates to the main content can be placed inside an aside element.", 
+    "extraNote": "Extra Note: Remember that semantic tags not only make your HTML code easier to read for other developers, but they also significantly improve accessibility and search engine optimization (SEO)."
+  },
+   {
+    "id": 2, 
+    "title": "Lesson 2: Working with Rich Media and Figures", 
+    "description": "Web pages can host rich multimedia experiences using built-in audio and video player elements. The source element is utilized within media tags to point to specific media files, ensuring proper playback. Media text tracks can be added to provide text alternatives, such as subtitles or captions, for accessibility. Visual elements like images or diagrams should be grouped with their descriptive labels using figure and figure caption tags.", 
+    "extraNote": "Extra Note: Always provide multiple source formats (such as MP4 and WebM for videos) inside your media tags to ensure compatibility across different web browsers."
+  },
+  {
+    "id": 3, 
+    "title": "Lesson 3: Quotations, Citations, and Text Details", 
+    "description": "Quotations can be styled appropriately depending on length, using block quotes for long passages and short quotes for inline text. Whenever you quote or reference outside material, the cite tag should be used to specify the work title or author. Specialized text tags help clarify specific content, such as defining abbreviations or marking up machine-readable dates and times.", 
+    "extraNote": "Extra Note: When writing dates and times for a schedule, using a machine-readable format helps search engines and automated tools parse your timeline correctly."
+  },
+  {
+    "id": 4, 
+    "title": "Lesson 4: Interactive Elements, Dates, and Contact Details", 
+    "description": "HTML provides built-in interactive and metadata tags that handle common interface patterns without extra scripting. Disclosure widgets like details and summary let users expand or collapse answers on demand, while dialog elements can display modal or inline prompts. Specialized elements such as time and address give clear meaning to schedules, timestamps, and physical or instructor contact locations. Using these elements accurately keeps interactive sections predictable, readable, and accessible across browsers.", 
+    "extraNote": "Extra Note: Always include a clear datetime attribute on time tags when publishing schedules so automated tools can read exact dates and times reliably."
+  }
+]
